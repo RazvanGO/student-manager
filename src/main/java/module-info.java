@@ -3,6 +3,6 @@ module me.serbob.studentmanager {
     requires javafx.fxml;
 
 
-    opens me.serbob.studentmanager to javafx.fxml;
-    exports me.serbob.studentmanager;
+    opens loose.oose.fis.lab.student.manager to javafx.fxml;
+    exports loose.oose.fis.lab.student.manager;
 }
