@@ -58,7 +58,7 @@
             <!-- Default configuration for running with: mvn clean javafx:run -->
             <id>default-cli</id>
             <configuration>
-              <mainClass>me.serbob.studentmanager/me.serbob.studentmanager.HelloApplication</mainClass>
+              <mainClass>loose.oose.fis.lab.student.manager/loose.oose.fis.lab.student.manager.HelloApplication</mainClass>
               <launcher>app</launcher>
               <jlinkZipName>app</jlinkZipName>
               <jlinkImageName>app</jlinkImageName>
